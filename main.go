@@ -39,6 +39,22 @@ func main() {
 	for index,value:=range mySlice2 {
 		fmt.Printf("Index is %d and Value is %s\n",index,value)
 	}
+	for i:=0;i<3;i++{
+		fmt.Println("Jimmy choo choo")
+	}
+	for i:=0;i<len(mySlice2);i++{
+		fmt.Println(mySlice2[i])
+	}
+	mp:=make(map[string]int)
+	mp["Jane"]=41
+	mp["Mary"]=43
+	mp["Jacob"]=51
+
+	delete(mp,"Mary")
+	fmt.Println(mp)
+
+	_,ok:=mp["Jimmy"]
+	fmt.Println(ok)
 	fmt.Println(mySlice)
 	user :=User{"Jane"}
 	user.Greet()
